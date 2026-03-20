@@ -1,0 +1,15 @@
+export const DataStandards = {
+    GuidLength: 36,
+    ShortCodeLength: 32,
+    CurrencyCodeLength: 3,
+    ExternalIdMaxLength: 128,
+    NameMaxLength: 255,
+    UrlMaxLength: 2048,
+    LocationMaxLength: 255,
+    DurationMaxLength: 64,
+    AuthorizationMaxLength: 255,
+    FreeTextMaxLength: 1024,
+    LongTextMaxLength: 8192,
+    EmbeddingModelMaxLength: 255,
+    JobEmbeddingDimensions: 4096,
+} as const;

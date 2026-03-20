@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1773687552509,
+      "tag": "0000_initial-migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1773689087999,
+      "tag": "0001_alter-job-embedding-dimensions",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1773689469538,
+      "tag": "0002_rename-languages-to-programming-languages",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1773690722877,
+      "tag": "0003_add-job-source-snapshot",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1773779056500,
+      "tag": "0004_job-seniority-array",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1773780053238,
+      "tag": "0005_split-job-technologies",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1773793647188,
+      "tag": "0006_remove-job-platforms",
+      "breakpoints": true
+    }
+  ]
+}

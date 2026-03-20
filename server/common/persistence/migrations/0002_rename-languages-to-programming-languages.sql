@@ -1,0 +1,1 @@
+ALTER TABLE "jobs" RENAME COLUMN "languages" TO "programming_languages";

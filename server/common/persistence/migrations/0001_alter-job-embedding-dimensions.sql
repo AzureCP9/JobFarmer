@@ -1,0 +1,1 @@
+ALTER TABLE "job_embeddings" ALTER COLUMN "embedding" SET DATA TYPE vector(4096);
